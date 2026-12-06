@@ -1,0 +1,6 @@
+data/
+__pycache__/
+*.log
+!experiments/flyhash/results/baseline.log
+experiments/flyhash/results/growth/logs/
+experiments/flyhash/results/growth/log4/
